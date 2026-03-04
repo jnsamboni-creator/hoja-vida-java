@@ -7,4 +7,5 @@ public class DatosHojaVida {
     String perfil = "Estudiante de Ingeniería Informática";
     String habilidades = "Java, Git";
     String idiomas = "Español";
+    String experiencia = "Proyecto académico en Java";
 }
